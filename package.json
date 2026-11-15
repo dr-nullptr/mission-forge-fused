@@ -1,0 +1,10 @@
+{
+  "name": "mission-forge",
+  "version": "1.0.0",
+  "description": "Space mission design game",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/run.js && node tests/rooms.js && node tests/search-balance.js"
+  }
+}
